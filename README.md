@@ -44,11 +44,11 @@ full-stack web uygulamasıdır.
 - frontend/ : Kullanıcı arayüzü
 - backend/ : API, iş mantığı ve veritabanı işlemleri
 
-## Güvenlik ve Yapılandırma
+## Yapılandırma
 
-JWT gizli anahtarı kaynak kodunda saklanmamaktadır.
-Yerel geliştirme ortamında .NET User Secrets üzerinden
-Jwt:Key değeri tanımlanmalıdır.
+Uygulamanın yerel ortamda çalıştırılabilmesi için
+JWT anahtarı .NET User Secrets üzerinden
+`Jwt:Key` olarak tanımlanmalıdır.
 
 ## Proje Hakkında
 
